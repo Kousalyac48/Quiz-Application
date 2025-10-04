@@ -1,0 +1,201 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto+Slab&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #f0f0f0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  text-align: center;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.3);
+  box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  height: 60px;
+  margin-bottom: 0.5rem;
+}
+
+h1 {
+  font-family: 'Roboto Slab', serif;
+  margin: 0;
+  font-weight: 700;
+  font-size: 2rem;
+}
+
+main {
+  flex-grow: 1;
+  max-width: 700px;
+  margin: 2rem auto;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+.timer-container {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  text-align: right;
+  color: #ffd166;
+  letter-spacing: 1.5px;
+  font-family: 'Roboto Slab', serif;
+}
+
+#question-container h3 {
+  margin: 0 0 0.5rem 0;
+  font-weight: 700;
+}
+
+#question-container p {
+  font-size: 1.2rem;
+  margin: 0 0 1rem 0;
+  font-family: 'Montserrat', sans-serif;
+}
+
+#question-container form label {
+  display: block;
+  margin-bottom: 0.8rem;
+  font-size: 1.1rem;
+  cursor: pointer;
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  transition: background-color 0.3s;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+#question-container form label:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+input[type="radio"] {
+  margin-right: 0.6rem;
+  accent-color: #ffd166;
+  cursor: pointer;
+}
+
+.buttons {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+button {
+  background: #ffd166;
+  color: #333;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgb(255 209 102 / 0.5);
+  transition: background-color 0.3s ease;
+  user-select: none;
+}
+
+button:disabled {
+  background: #bbb;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+button:hover:not(:disabled) {
+  background: #ffca3a;
+}
+
+.hidden {
+  display: none;
+}
+
+#result-section {
+  text-align: center;
+}
+
+#result-summary {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+#result-details {
+  max-height: 300px;
+  overflow-y: auto;
+  text-align: left;
+  background: rgba(255 255 255 / 0.1);
+  padding: 1rem;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.q-row {
+  margin-bottom: 1rem;
+}
+
+.correct {
+  color: #00ff7f;
+  font-weight: 700;
+}
+
+.wrong {
+  color: #ff4c4c;
+  font-weight: 700;
+}
+
+.muted {
+  color: #ccc;
+  font-style: italic;
+}
+
+#history-section {
+  margin-top: 3rem;
+  background: rgba(0, 0, 0, 0.3);
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#history-section h2 {
+  margin-top: 0;
+  font-family: 'Roboto Slab', serif;
+  color: #ffd166;
+}
+
+#history-list {
+  list-style: none;
+  padding-left: 0;
+  max-height: 180px;
+  overflow-y: auto;
+  margin-bottom: 1rem;
+  font-family: monospace;
+}
+
+#history-list li {
+  border-bottom: 1px solid rgba(255, 209, 102, 0.4);
+  padding: 0.4rem 0;
+  font-size: 0.95rem;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 0.9rem;
+  color: #aaa;
+}

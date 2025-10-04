@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Web Tech Quiz App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <img src="https://cdn-icons-png.flaticon.com/512/1055/1055646.png" alt="Quiz Logo" class="logo" />
+    <h1>Web Technologies Quiz</h1>
+  </header>
+
+  <main>
+    <section id="quiz-section">
+      <div class="timer-container">
+        Time Left: <span id="timer">05:00</span>
+      </div>
+
+      <div id="question-container"></div>
+
+      <div class="buttons">
+        <button id="prev-btn" disabled>Previous</button>
+        <button id="next-btn">Next</button>
+        <button id="submit-btn">Submit</button>
+        <button id="exit-btn">Exit</button>
+      </div>
+    </section>
+
+    <section id="result-section" class="hidden">
+      <h2>Quiz Result</h2>
+      <p id="result-summary"></p>
+      <div id="result-details"></div>
+      <button id="result-back">Retake Quiz</button>
+    </section>
+
+    <section id="history-section">
+      <h2>Attempt History</h2>
+      <ul id="history-list"></ul>
+      <button id="clear-history-btn">Clear History</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 QuizApp by You</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
